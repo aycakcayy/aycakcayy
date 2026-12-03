@@ -6,11 +6,11 @@
 
 ### Latest Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [Umbrella Helm Chart](https://aycaakcay.medium.com/umbrella-helm-chart-d65fe86c09ce?source=rss-7b35a05877bf------2)
 - [ACM Pull Model ile GitOps Mimarilerinde Ölçeklenebilirlik ve Esneklik](https://medium.com/t%C3%BCrk-telekom-bulut-teknolojileri/acm-pull-model-ile-gitops-mimarilerinde-%C3%B6l%C3%A7eklenebilirlik-ve-esneklik-cd06325a4cff?source=rss-7b35a05877bf------2)
 - [Gitlab Duo](https://medium.com/t%C3%BCrk-telekom-bulut-teknolojileri/gitlab-duo-85e164ba2f0d?source=rss-7b35a05877bf------2)
 - [ArgoCD vs Flux](https://medium.com/t%C3%BCrk-telekom-bulut-teknolojileri/argocd-vs-flux-e4db436e122f?source=rss-7b35a05877bf------2)
 - [GitLab CI/CD](https://medium.com/t%C3%BCrk-telekom-bulut-teknolojileri/gitlab-ci-cd-47b5f9186f38?source=rss-7b35a05877bf------2)
-- [CoSign | Container İmzalama](https://medium.com/t%C3%BCrk-telekom-bulut-teknolojileri/cosign-container-i%CC%87mzalama-94fde7e13931?source=rss-7b35a05877bf------2)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
